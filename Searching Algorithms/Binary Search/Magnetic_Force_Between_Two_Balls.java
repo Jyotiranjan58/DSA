@@ -17,7 +17,7 @@ O(mlogn)
 
 import java.util.*;
 
-class Solution {
+class Magnetic_Force_Between_Two_Balls {
     static boolean isValidAnswer(int[] arr, int m, int mid) {
         int count = 1;
         int lastPosition = arr[0];
